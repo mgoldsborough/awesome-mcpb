@@ -53,6 +53,7 @@ mpak run ./server.mcpb
 - [Anki](https://github.com/tbroadley/ankiconnect-mcpb) - Flashcard operations via AnkiConnect.
 - [Bear](https://github.com/jkawamoto/mcp-bear) - Notes app integration for macOS.
 - [Productboard](https://github.com/benmillerat/productboard-mcpb) - Product management and roadmap workflows.
+- [Screenpipe](https://github.com/screenpipe/screenpipe/tree/main/packages/screenpipe-mcp) - Search locally captured screen text and audio history from a running desktop recorder.
 - [Things](https://github.com/mbmccormick/things-mcpb) - Task management via Things app for macOS.
 - [YNAB](https://github.com/dizzlkheinz/ynab-mcpb) - Budget management with You Need A Budget.
 
