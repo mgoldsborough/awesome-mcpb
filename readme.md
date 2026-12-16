@@ -86,6 +86,7 @@ mpak run ./server.mcpb
 - [OpenWeatherMap](https://github.com/NimbleBrainInc/mcp-openweathermap) - Weather forecasts, air quality, and UV index data.
 - [PDF.co](https://github.com/NimbleBrainInc/mcp-pdfco) - PDF manipulation, conversion, OCR, and text extraction.
 - [PolyNeural](https://github.com/PolyNeural-ai/mcpb) - Persistent AI memory via knowledge graphs.
+- [Vodka GTA MCP](https://github.com/lpm-ai/vodkagta-mcp) - Local read-only `.mcpb` desktop bundle for VODKA GTA 6 PC hardware compatibility checks, GPU guides, stutter troubleshooting, and frame-time analysis.
 
 ## Build Tools
 
