@@ -53,6 +53,7 @@ mpak run ./server.mcpb
 - [Anki](https://github.com/tbroadley/ankiconnect-mcpb) - Flashcard operations via AnkiConnect.
 - [Bear](https://github.com/jkawamoto/mcp-bear) - Notes app integration for macOS.
 - [Productboard](https://github.com/benmillerat/productboard-mcpb) - Product management and roadmap workflows.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 - [Things](https://github.com/mbmccormick/things-mcpb) - Task management via Things app for macOS.
 - [YNAB](https://github.com/dizzlkheinz/ynab-mcpb) - Budget management with You Need A Budget.
 
